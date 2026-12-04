@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Anmeldung Elternteil": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Kontaktdaten ohne numerische Kette oder Datumspaare, daher keine Formeln und keine Defaults (Einwilligung muss bewusst gegeben werden)."
+    },
+    "Angemeldete Kinder": {
+      "placeholders_set": 5,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es nur Stammdaten des Kindes ohne numerische Berechnung gibt und kein Datumspaar vorhanden ist."
+    }
+  }
+}

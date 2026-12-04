@@ -1,0 +1,14 @@
+{
+  "AnmeldungElternteilDialog.tsx": {
+    "eltern_vorname": "z. B. Anna",
+    "eltern_nachname": "z. B. Müller",
+    "eltern_email": "z. B. anna.mueller@beispiel.de"
+  },
+  "AngemeldeteKinderDialog.tsx": {
+    "anmeldung": "Welches Elternteil?",
+    "kind_vorname": "z. B. Emma",
+    "kind_nachname": "z. B. Müller",
+    "geburtsdatum": "Wann wurde das Kind geboren?",
+    "kind_email": "z. B. emma@beispiel.de"
+  }
+}

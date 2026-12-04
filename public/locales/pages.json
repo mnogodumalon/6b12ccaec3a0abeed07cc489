@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "en": {
+      "Alle Startpässe sind da — zuletzt angemeldet: {0}.": "All start passes received — last registered: {0}.",
+      "Alle Startpässe sind eingegangen.": "All start passes have been received.",
+      "Eltern: {0}": "Parents: {0}",
+      "Familie nachmelden": "Register family late",
+      "Heute angemeldet": "Registered today",
+      "Keine Anmeldung passt zu diesem Filter.": "No registration matches this filter.",
+      "Kind oder Elternteil suchen": "Search child or parent",
+      "Kinder je Strecke": "Children per route",
+      "Nachreichen": "Submit",
+      "Neueste Anmeldungen": "Latest registrations",
+      "Noch keine Anmeldung — teile den Link zur Anmeldeseite oder erfasse die erste Familie hier.": "No registrations yet — share the registration page link or add the first family here.",
+      "Noch keine Kinder angemeldet.": "No children registered yet.",
+      "Ohne Namen": "Unnamed",
+      "Ohne Startpass": "No start pass",
+      "Ohne Strecke": "No route",
+      "Startpass fehlt": "Start pass missing",
+      "Startpass nachreichen": "Submit start pass",
+      "Weitere {0} anzeigen": "Show {0} more",
+      "{0} Jahre": "{0} years",
+      "{0} muss den Startpass noch nachreichen.": "{0} still needs to submit the start pass.",
+      "{0} müssen den Startpass noch nachreichen.": "{0} still need to submit the start pass."
+    }
+  },
+  "v": 1
+}
