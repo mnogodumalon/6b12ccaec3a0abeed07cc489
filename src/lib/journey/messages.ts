@@ -31,6 +31,8 @@ export type MessageFieldKey<E extends EntityKey> = E extends keyof MessageFields
 
 export const REQUIRED_MESSAGES: { [E in EntityKey]?: Partial<Record<MessageFieldKey<E>, string>> } = {
   // <custom:messages>
+  anmeldung_elternteil: { eltern_vorname: "Bitte den Vornamen des Elternteils eingeben.", eltern_nachname: "Bitte den Nachnamen des Elternteils eingeben.", eltern_email: "Bitte die E-Mail-Adresse eingeben.", eltern_handy: "Bitte die Handynummer eingeben.", einwilligung_datenschutz: "Bitte die Datenschutz-Einwilligung bestätigen." },
+  angemeldete_kinder: { anmeldung: "Bitte ein Elternteil auswählen.", kind_vorname: "Bitte den Vornamen des Kindes eingeben.", kind_nachname: "Bitte den Nachnamen des Kindes eingeben.", geburtsdatum: "Bitte das Geburtsdatum wählen.", strecke: "Bitte eine Strecke wählen." },
   // </custom:messages>
 };
 
